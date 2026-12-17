@@ -182,9 +182,21 @@ export function Footer() {
         {/* Bottom bar */}
         <div className="mt-12 pt-8 border-t border-white/10">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
-            <p className="text-white/40 text-sm">
-              &copy; {new Date().getFullYear()}{" "}KL16GARAGE &amp; INFINITY DETAILING STUDIO by R &amp; Co. All rights reserved.
+            <p className="text-white/40 text-sm text-center md:text-left">
+              &copy; {new Date().getFullYear()}{" "}KL16GARAGE &amp; INFINITY DETAILING STUDIO
             </p>
+            <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-white/10 bg-white/5">
+              <span className="text-[11px] font-medium uppercase tracking-[0.18em] text-white/55">
+                Powered by
+              </span>
+              <Image
+                src="/images/ozmo-innovations.svg"
+                alt="OZMO Innovations"
+                width={128}
+                height={16}
+                className="h-4 w-auto"
+              />
+            </div>
             <div className="flex items-center gap-6 text-white/40 text-sm">
               <button onClick={() => scrollToSection("#home")} className="hover:text-[#D50000] transition-colors">Privacy Policy</button>
               <button onClick={() => scrollToSection("#home")} className="hover:text-[#D50000] transition-colors">Terms of Service</button>

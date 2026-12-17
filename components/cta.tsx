@@ -132,16 +132,15 @@ export function CTA() {
             </motion.div>
             <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
               <a 
-                href="https://wa.me/60123456789" 
+                href="https://wa.me/971585903788" 
                 target="_blank" 
                 rel="noopener noreferrer"
               >
                 <Button
                   size="lg"
-                  variant="outline"
-                  className="border-white/30 text-white hover:bg-white/10 hover:border-white/50 font-semibold px-8 py-6 text-lg rounded-sm uppercase tracking-wider transition-all duration-300 min-w-[220px]"
+                  className="bg-white/5 backdrop-blur-sm border border-white/40 text-white hover:bg-[#25D366]/20 hover:text-white hover:border-[#25D366] font-semibold px-8 py-6 text-lg rounded-sm uppercase tracking-wider transition-all duration-300 min-w-[220px]"
                 >
-                  <MessageCircle className="w-5 h-5 mr-2" />
+                  <MessageCircle className="w-5 h-5 mr-2 text-[#25D366]" />
                   WhatsApp Us
                 </Button>
               </a>
@@ -156,11 +155,11 @@ export function CTA() {
             className="flex flex-col sm:flex-row items-center justify-center gap-6 mt-12"
           >
             <a 
-              href="tel:+60123456789" 
+              href="tel:+971585903788" 
               className="flex items-center gap-2 text-white/60 hover:text-white transition-colors"
             >
               <Phone className="w-5 h-5 text-[#D50000]" />
-              <span>+9 71585903788</span>
+              <span>+971 585903788</span>
             </a>
           </motion.div>
 

@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion"
 import { Button } from "@/components/ui/button"
-import { ChevronDown, Sparkles } from "lucide-react"
+import { ChevronDown } from "lucide-react"
 import Image from "next/image"
 import { useEffect, useState } from "react"
 
@@ -93,23 +93,11 @@ export function Hero() {
       />
 
       {/* Content */}
-      <div className="relative z-10 container mx-auto px-4 lg:px-8 text-center pt-20">
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.2 }}
-          className="mb-6"
-        >
-          <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-[#D50000]/30 bg-[#D50000]/10 text-[#D50000] text-sm font-medium uppercase tracking-wider">
-            <Sparkles className="w-4 h-4" />
-            Where Shine Meets Precision
-          </span>
-        </motion.div>
-
+      <div className="relative z-10 container mx-auto px-4 lg:px-8 text-center pt-20 pb-24">
         <motion.h1
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.4 }}
+          transition={{ duration: 0.8, delay: 0.2 }}
           className="text-4xl md:text-6xl lg:text-7xl xl:text-8xl font-bold text-white mb-6 leading-tight"
         >
           <span className="block">Premium Car & Bike</span>
@@ -119,7 +107,7 @@ export function Hero() {
         <motion.p
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.6 }}
+          transition={{ duration: 0.8, delay: 0.4 }}
           className="text-lg md:text-xl text-white/70 max-w-3xl mx-auto mb-10 leading-relaxed"
         >
           KL16GARAGE & INFINITY DETAILING STUDIO delivers world-class car and motorcycle detailing,
@@ -129,7 +117,7 @@ export function Hero() {
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.8 }}
+          transition={{ duration: 0.8, delay: 0.6 }}
           className="flex flex-col sm:flex-row items-center justify-center gap-4"
         >
           <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
@@ -144,9 +132,8 @@ export function Hero() {
           <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
             <Button
               size="lg"
-              variant="outline"
               onClick={() => scrollToSection("#services")}
-              className="bg-white text-black border-white hover:bg-white/90 hover:border-white font-semibold px-8 py-6 text-lg rounded-sm uppercase tracking-wider transition-all duration-300 min-w-[200px]"
+              className="bg-white/5 backdrop-blur-sm border border-white/40 text-white hover:bg-white/15 hover:text-white hover:border-white font-semibold px-8 py-6 text-lg rounded-sm uppercase tracking-wider transition-all duration-300 min-w-[200px]"
             >
               Explore Services
             </Button>
@@ -157,8 +144,8 @@ export function Hero() {
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 1 }}
-          className="mt-20 grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto"
+          transition={{ duration: 0.8, delay: 0.8 }}
+          className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto"
         >
           {[
             { value: "5000+", label: "Vehicles Detailed" },
